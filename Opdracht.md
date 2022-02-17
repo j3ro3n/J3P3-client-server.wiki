@@ -9,14 +9,14 @@ De opdracht bestaat uit twee delen. Je beschrijft eerst de requirements en een a
 
 Maak een lijst met requirements. Maak aan de hand daarvan een voorstel voor een applicatieprotocol waarbij je de volgende punten in acht neemt:
 
-_ Doe dit samen met één of twee andere teams!
-_ Zorg voor een correcte afhandeling van netwerkproblemen
-_ (storingen moeten geen verminkte of onvolledige bestanden achterlaten).
-_ Zorg dat bestanden groter dan 4GB uitgewisseld kunnen worden.
-_ Houd rekening met verschillende bestandssystemen bij bestandsnamen.
-_ (lengte, tekenset (UTF8 / UCS2), toegestane tekens, ...)
-_ Op de server moeten meerdere clients tegelijk aangesloten kunnen zijn.
-_ Gebruik HTTP als inspiratie.
+- Doe dit samen met één of twee andere teams!
+- Zorg voor een correcte afhandeling van netwerkproblemen
+- (storingen moeten geen verminkte of onvolledige bestanden achterlaten).
+- Zorg dat bestanden groter dan 4GB uitgewisseld kunnen worden.
+- Houd rekening met verschillende bestandssystemen bij bestandsnamen.
+- (lengte, tekenset (UTF8 / UCS2), toegestane tekens, ...)
+- Op de server moeten meerdere clients tegelijk aangesloten kunnen zijn.
+- Gebruik HTTP als inspiratie.
 
 # Deel 2. 
 ## Ontwerp en bouw client en server
