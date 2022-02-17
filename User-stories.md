@@ -9,18 +9,18 @@
 - Als gebruiker wil ik geuploade bestanden ophalen, zodat ik de bestanden lokaal in mijn bezit heb.
 
 - Als gebruiker wil ik dat de verbinding altijd over https gaat zodat de verbinding veilig is.
-- Als gebruiker wil ik dat de bestanden een sha256 hashwaarde krijgen zodat gecontrolleerd kan worden dat het bestand correct is.
-- Als gebruiker wil ik dat er een correcte afhandeling van netwerkproblemen is
+- Als gebruiker wil ik dat de bestanden een sha256 hashwaarde krijgen zodat gecontroleerd kan worden dat het bestand correct is.
+- Als gebruiker wil ik dat er een correcte afhandeling van netwerkproblemen is.
 
 
 
-###Directory
+### Directory
 Functie 1:    Create/Update    ->  client.jar --make-dir $DIR
 Functie 2:    Read             ->  client.jar --list $DIR
 Functie 2.1:  Read             ->  client.jar --fetch $DIR
 Functie 3:    Delete           ->  client.jar --remove $DIR
 
-###File
+### File
 Functie 4:    Create/Update    ->  client.jar --backup $LOCAL_FILE:$REMOTE_DIR
 Functie 5:    Read             ->  client.jar --fetch $FILE
 Functie 6:    Delete           ->  client.jar --remove $FILE
