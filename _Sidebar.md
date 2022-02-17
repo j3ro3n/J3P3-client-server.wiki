@@ -9,4 +9,4 @@
     * [[Usecasediagram]]
     * [[Classdiagram]]
     * [[Packagesdiagram]]
-- [[Versioncontrol]]
+- [[Versiecontrole]]
