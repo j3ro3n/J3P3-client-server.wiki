@@ -15,12 +15,18 @@
 
 
 ### Directory
-Functie 1:    Create/Update    ->  client.jar --make-dir $DIR
-Functie 2:    Read             ->  client.jar --list $DIR
-Functie 2.1:  Read             ->  client.jar --fetch $DIR
-Functie 3:    Delete           ->  client.jar --remove $DIR
+>Functie 1:    Create/Update    ->  client.jar --make-dir $DIR
+>
+>Functie 2:    Read             ->  client.jar --list $DIR
+>
+>Functie 2.1:  Read             ->  client.jar --fetch $DIR
+>
+>Functie 3:    Delete           ->  client.jar --remove $DIR
+
 
 ### File
-Functie 4:    Create/Update    ->  client.jar --backup $LOCAL_FILE:$REMOTE_DIR
-Functie 5:    Read             ->  client.jar --fetch $FILE
-Functie 6:    Delete           ->  client.jar --remove $FILE
+>Functie 4:    Create/Update    ->  client.jar --backup $LOCAL_FILE:$REMOTE_DIR
+>
+>Functie 5:    Read             ->  client.jar --fetch $FILE
+>
+>Functie 6:    Delete           ->  client.jar --remove $FILE
