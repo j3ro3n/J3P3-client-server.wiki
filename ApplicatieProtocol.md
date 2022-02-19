@@ -28,7 +28,7 @@ Het HTTP definieert de indeling van en de volgorde waarin berichten tussen de br
 HTTP wordt met behulp van twee applicaties geïmplementeerd: een clientapplicatie en een serverapplicatie. De clientapplicatie en de serverapplicatie, 
 die op verschillende hosts draaien, communiceren met elkaar door middel van HTTP-berichten.
 
-## Mon-persistente en persistente verbindingen
+## Non-persistente en persistente verbindingen
 
 Bij non-persistente verbinding gaat elke combinatie van verzoek en een respons telkens over een afzonderlijke TCP-verbinding verzonden.
 Bij persistente verbinding gaan alle verzoeken en bijbehorende respons over dezelfde TCP-verbinding.
