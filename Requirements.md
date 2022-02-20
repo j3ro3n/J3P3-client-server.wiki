@@ -9,13 +9,13 @@ die de gebruikers met het ICT-systeem gaan uitvoeren. Hiervoor wordt nogal eens 
 UML) gebruikt.
 
 * Als gebruiker wil ik bestanden en directories uploaden, handmatig en periodiek
-    * Als gebruiker wil ik de client-applicatie kunnen starten vanaf de terminal commandline.
-    * Als gebruiker wil ik bestanden groter dan 4GB uploaden naar de remote server.
-    * Als gebruiker wil dat het systeem geïnformeerd wordt als een taak geslaagd of mislukt is.
-    * Als gebruiker wil ik dat de bestanden een sha256 hashwaarde krijgen zodat ik kan controleren of de besntanden
-      correct zijn na up- download.
-    * Als gebruiker wil ik een remote directory structuur aan kunnen maken.
-    * Als gebruiker wil ik dat de verbinding tussen client en server over HTTPS gaat.
+* Als gebruiker wil ik de client-applicatie kunnen starten vanaf de terminal commandline.
+* Als gebruiker wil ik bestanden groter dan 4GB uploaden naar de remote server.
+* Als gebruiker wil dat het systeem geïnformeerd wordt als een taak geslaagd of mislukt is.
+* Als gebruiker wil ik dat de bestanden een sha256 hashwaarde krijgen zodat ik kan controleren of de besntanden
+correct zijn na up- download.
+* Als gebruiker wil ik een remote directory structuur aan kunnen maken.
+* Als gebruiker wil ik dat de verbinding tussen client en server over HTTPS gaat.
 
 ## Systeemrequirements
 
