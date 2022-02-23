@@ -1,5 +1,5 @@
 # Het Sushi-applicatieprotocol  
-Het applicatieprotocol dat is opgesteld voor de opdracht tussen de 2 clients van het Res-team en het @@-team wordt het Sushi protocol genoemd.
+Het applicatieprotocol dat is opgesteld voor de opdracht tussen de 2 clients van het Red-team en het @@-team wordt het Sushi protocol genoemd.
 Het Sushi applicatieprotocol zorgt voor de communnicatie tussen de client en de server. 
 
 ## Waar moet het Sushi-applicaiteprotocol aan voldoen  
