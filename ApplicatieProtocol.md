@@ -43,5 +43,5 @@ only support utf8
 
 # Visualisatie van het sushi-protocol
 
-![](images/sushi-protocol.png)
+![](images/protocol.png)
 
