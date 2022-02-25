@@ -41,4 +41,7 @@ request header: method, encryption, path
 body: data stream  
 only support utf8
 
+# Visualisatie van het sushi-protocol
+
+![](images/sushi-protocol.png)
 
