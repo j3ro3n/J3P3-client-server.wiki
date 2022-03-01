@@ -54,4 +54,4 @@ categorieën kwaliteitseisen en kan heel goed als checklist worden gebruikt.
 
 ## Infrastructuur applicatie
 
-![Infrastructuur applicatie ]
+![Infrastructuur applicatie](images/infrastructuur.png)
