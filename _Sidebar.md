@@ -5,6 +5,7 @@
 - [[User-stories]]
 - [[Requirements]]
 - [[ApplicatieProtocol]]
+- [[Infrastructuur]]
 - [[HTTP-protocol]]
 - [[UML]]
     * [[UsecaseScenarios]]

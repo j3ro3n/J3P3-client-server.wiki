@@ -50,4 +50,8 @@ categorieën kwaliteitseisen en kan heel goed als checklist worden gebruikt.
 * Het systeem mag geuploade bestanden niet uitvoeren op de server (local read, write. not execute)
 * Bestanden zijn door iedereen te benaderen met het juiste vault wachtwoord.
 * De applicatie en server moeten testbaar zijn door middel van UT's. 
-* De gebruiker hoeft alleen gebruik te maken van het executable jar bestand. Installatie moet niet nodig zijn.
+* De gebruiker hoeft alleen gebruik te maken van het executable jar bestand. Installatie moet niet nodig zijn.  
+
+## Infrastructuur applicatie
+
+![Infrastructuur applicatie ]

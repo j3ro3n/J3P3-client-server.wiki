@@ -1,6 +1,6 @@
 # Usecase Scenarios
 Voor de filesharing applicatie van het Red-team zijn een aantal use-case scenarios uitgewerkt.  
-De onderstaande use-cases..... 
+De onderstaande use-cases.....  
 #
 Usecase 1
 
