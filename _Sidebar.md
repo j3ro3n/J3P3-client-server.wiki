@@ -7,7 +7,7 @@
 - [[ApplicatieProtocol]]
 - [[HTTP-protocol]]
 - [[UML]]
-    * [[Usecasescenarios]]
+    * [[UsecaseScenarios]]
     * [[Usecasediagram]]
     * [[Classdiagram]]
     * [[Packagesdiagram]]
