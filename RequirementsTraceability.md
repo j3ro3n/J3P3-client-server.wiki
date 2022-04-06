@@ -10,7 +10,7 @@ UML) gebruikt.
 
 | Requirement ID | Priority | Requirement user                                                                                                                                                                       |
 |----------------|----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Req_01         | Prio_02  | * Als gebruiker wil ik bestanden en directories uploaden, handmatig en periodiek                                                                                                       |
+| Req_01         | Prio_02  | * Als gebruiker wil ik bestanden handmatig uploaden                                                                                                      |
 | Req_02         | Prio_01  | * Als gebruiker wil ik de client-applicatie kunnen starten vanaf de terminal commandline.                                                                                              |
 | Req_03         | Prio_01  | * Als gebruiker wil ik bestanden groter dan 4GB uploaden naar de remote server.                                                                                                        |
 | Req_04         | Prio_04  | * Als gebruiker wil dat het systeem geïnformeerd wordt als een taak geslaagd of mislukt is.                                                                                            |
@@ -32,9 +32,8 @@ ICT-systeem uitvoert ten behoeve van een gebruiker van het systeem.
 | Req_12         | Prio_03  |* Het systeem moet een remote directory structuur kunnen maken.|
 | Req_13         | Prio_03  |* Het systeem moet de bestanden synchroniseren met de server.|
 | Req_14         | Prio_04  |* Het systeem moet conflicterende processen stoppen.|
-| Req_15         | Prio_03  |* Het systeem moet periodiek de bestanden synchroniseren.|
-| Req_16         | Prio_01  |* Het systeem moet het SUSHI protocol accepteren.|
-| Req_17         | Prio_05  |* Het systeem moet met een 70th percentile van de maximale upload en download snelheid van de gebruiker functioneren.|
+| Req_15         | Prio_01  |* Het systeem moet het SUSHI protocol accepteren.|
+| Req_16         | Prio_05  |* Het systeem moet met een 70th percentile van de maximale upload en download snelheid van de gebruiker functioneren.|
 
 ## Niet-functionele requirements
 
@@ -44,14 +43,14 @@ categorieën kwaliteitseisen en kan heel goed als checklist worden gebruikt.
 
 | Requirement ID | Priority | Requirement non-functional                                                                                                                                                                                           |
 |----------------|----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Req_18         | Prio_01  | * Het systeem moet enkel voldoen aan alle functionele eisen die hierboven zijn beschreven.                                                                                                                           |
-| Req_19         | Prio_02  | * Tijdens de upload en download moet de accuraatheid van het bestand gewaarborgd blijven.                                                                                                                            |
-| Req_20         | Prio_01  | * Het systeem moet te gebruiken zijn op alle Operating Systems (JVM).                                                                                                                                                |
-| Req_21         | Prio_01  | * De bestanden in het systeem moeten door meerdere gebruikers te benaderen zijn.                                                                                                                                     |
-| Req_22         | Prio_03  | * Het systeem moet informatie over uploadsnelheid en bestandsafhandelingen delen met de gebruikers.                                                                                                                  |
-| Req_23         | Prio_04  | * Het systeem moet schaalbaar zijn als er meerdere gebruikers actief zijn.                                                                                                                                           |
-| Req_24         | Prio_03  | * Als een bestandoverdracht eenmaal faalt, mag de gebruiker dit niet merken. Door een maximum aantal retries bij netwerk errors (2) kunnen er meerdere pogingen gedaan worden voordat de gebruiker geinformeerd wordt.|
-| Req_25         | Prio_04  | * Het systeem mag geuploade bestanden niet uitvoeren op de server (local read, write. not execute)                                                                                                                   | 
-| Req_26         | Prio_05  | * Bestanden zijn door iedereen te benaderen met het juiste vault wachtwoord.                                                                                                                                         |
-| Req_27         | Prio_01  | * De applicatie en server moeten testbaar zijn door middel van UT's.                                                                                                                                                 | 
-| Req_28         | Prio_01  | * De gebruiker hoeft alleen gebruik te maken van het executable jar bestand. Installatie moet niet nodig zijn.                                                                                                       | 
+| Req_17         | Prio_01  | * Het systeem moet enkel voldoen aan alle functionele eisen die hierboven zijn beschreven.                                                                                                                           |
+| Req_18         | Prio_02  | * Tijdens de upload en download moet de accuraatheid van het bestand gewaarborgd blijven.                                                                                                                            |
+| Req_19         | Prio_01  | * Het systeem moet te gebruiken zijn op alle Operating Systems (JVM).                                                                                                                                                |
+| Req_20         | Prio_01  | * De bestanden in het systeem moeten door meerdere gebruikers te benaderen zijn.                                                                                                                                     |
+| Req_21         | Prio_03  | * Het systeem moet informatie over uploadsnelheid en bestandsafhandelingen delen met de gebruikers.                                                                                                                  |
+| Req_22         | Prio_04  | * Het systeem moet schaalbaar zijn als er meerdere gebruikers actief zijn.                                                                                                                                           |
+| Req_23         | Prio_03  | * Als een bestandoverdracht eenmaal faalt, mag de gebruiker dit niet merken. Door een maximum aantal retries bij netwerk errors (2) kunnen er meerdere pogingen gedaan worden voordat de gebruiker geinformeerd wordt.|
+| Req_24         | Prio_04  | * Het systeem mag geuploade bestanden niet uitvoeren op de server (local read, write. not execute)                                                                                                                   | 
+| Req_25         | Prio_05  | * Bestanden zijn door iedereen te benaderen met het juiste vault wachtwoord.                                                                                                                                         |
+| Req_26         | Prio_01  | * De applicatie en server moeten testbaar zijn door middel van UT's.                                                                                                                                                 | 
+| Req_27         | Prio_01  | * De gebruiker hoeft alleen gebruik te maken van het executable jar bestand. Installatie moet niet nodig zijn.                                                                                                       | 
