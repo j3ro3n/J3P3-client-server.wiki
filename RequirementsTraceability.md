@@ -52,3 +52,7 @@ categorieën kwaliteitseisen en kan heel goed als checklist worden gebruikt.
 | Req_23         | Prio_04  | * Het systeem mag geuploade bestanden niet uitvoeren op de server (local read, write. not execute)                                                                                                                   |                                                                                                                               |
 | Req_24         | Prio_01  | * De applicatie en server moeten testbaar zijn door middel van UT's.                                                                                                                                                 | 
 | Req_25         | Prio_01  | * De gebruiker hoeft alleen gebruik te maken van het executable jar bestand of Docker container. Installatie moet niet nodig zijn.                                                                                                       | 
+
+
+
+

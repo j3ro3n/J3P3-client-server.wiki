@@ -2,7 +2,7 @@
 Het applicatieprotocol dat is opgesteld voor de opdracht tussen de 2 clients van het Red-team en het Rob/Bryan-team wordt het Sushi protocol genoemd.
 Het Sushi (Standard Uniform Staging Highway Interface) applicatieprotocol zorgt voor de communnicatie tussen de client en de server. 
 
-## Waar moet het Sushi-applicaiteprotocol aan voldoen  
+## Waar moet het Sushi-applicatieprotocol aan voldoen  
 > Request:    STATUS  
 > Response: 	checksum of all files currently on server  
 ####
@@ -26,7 +26,7 @@ Het Sushi (Standard Uniform Staging Highway Interface) applicatieprotocol zorgt 
 > Functie 4:    Create/Update    ->  client.jar --backup $LOCAL_FILE:$REMOTE_DIR  
 
 > Request:	DELETE  
-> Response: 	???  
+> Response: 	filename <file> has been removed  
 ####
 > Functie 3:    Delete           ->  client.jar --remove $DIR  
 > Functie 6:    Delete           ->  client.jar --remove $FILE  
