@@ -10,12 +10,12 @@ UML) gebruikt.
 
 | Requirement ID | Priority | Requirement user                                                                                                                                                                       |
 |----------------|----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Req_01         | Prio_04  | * Als gebruiker wil ik bestanden handmatig uploaden                                                                                                      |
-| Req_02         | Prio_04  | * Als gebruiker wil ik de client-applicatie kunnen starten vanaf de terminal commandline.                                                                                              |
+| Req_01         | Prio_02  | * Als gebruiker wil ik bestanden handmatig uploaden of downloaden                                                                                                                      |
+| Req_02         | Prio_01  | * Als gebruiker wil ik de client-applicatie kunnen starten vanaf de terminal commandline.                                                                                              |
 | Req_03         | Prio_01  | * Als gebruiker wil ik bestanden groter dan 4GB uploaden naar de remote server.                                                                                                        |
-| Req_04         | Prio_03  | * Als gebruiker wil dat het systeem geïnformeerd wordt als een taak geslaagd of mislukt is.                                                                                            |
-| Req_05         | Prio_04  | * Als gebruiker wil ik dat de bestanden een sha256 hashwaarde krijgen zodat ik kan controleren of de bestanden correct zijn na up- download en frequent kan verifieren voor wijzingen. |
-| Req_06         | Prio_05  | * Als gebruiker wil ik een remote directory structuur aan kunnen maken.                                                                                                                |
+| Req_04         | Prio_02  | * Als gebruiker wil dat het systeem geïnformeerd wordt als een taak geslaagd of mislukt is.                                                                                            |
+| Req_05         | Prio_01  | * Als gebruiker wil ik dat de bestanden een sha256 hashwaarde krijgen zodat ik kan controleren of de bestanden correct zijn na up- download en frequent kan verifieren voor wijzingen. |
+| Req_06         | Prio_03  | * Als gebruiker wil ik een remote directory structuur aan kunnen maken.                                                                                                                |
 | Req_07         | Prio_03  | * Als gebruiker wil ik dat de verbinding tussen client en server via het SUSHI applicatie-protocol en TLS transport-protocol verloopt.                                                 |
 
 ## Systeemrequirements
@@ -23,17 +23,17 @@ UML) gebruikt.
 Systeemrequirements (ook wel functional, software, solution of product requirements genoemd) zijn de acties die het
 ICT-systeem uitvoert ten behoeve van een gebruiker van het systeem.
 
-| Requirement ID | Priority | Requirement system |
-|----------------|----------|--------------------|
-| Req_08         | Prio_01  |* Het systeem moet de gebruiker op de console informeren als een opdracht goed is uitgevoerd.|
-| Req_09         | Prio_01  |* Het systeem moet de gebruiker op de console informeren als een opdracht fout is uitgevoerd.|
-| Req_10         | Prio_02  |* Het systeem moet bestanden groter dan 4GB toestaan om te up- en downloaden.|
-| Req_11         | Prio_01  |* Het systeem moet minimaal 20GB opslagruimte hebben.|
-| Req_12         | Prio_03  |* Het systeem moet een remote directory structuur kunnen maken.|
-| Req_13         | Prio_03  |* Het systeem moet de bestanden synchroniseren met de server.|
-| Req_14         | Prio_04  |* Het systeem moet conflicterende processen stoppen.|
-| Req_15         | Prio_03  |* Het systeem moet het SUSHI protocol accepteren.|
-| Req_16         | Prio_01  |* Het systeem moet met een 70th percentile van de maximale upload en download snelheid van de gebruiker functioneren.|
+| Requirement ID | Priority | Requirement system                                                                                      |
+|----------------|----------|---------------------------------------------------------------------------------------------------------|
+| Req_08         | Prio_01  | * Het systeem moet de gebruiker op de console informeren als een opdracht goed is uitgevoerd.           |
+| Req_09         | Prio_01  | * Het systeem moet de gebruiker op de console informeren als een opdracht fout is uitgevoerd.           |
+| Req_10         | Prio_02  | * Het systeem moet bestanden groter dan 4GB toestaan om te up- en downloaden.                           |
+| Req_11         | Prio_01  | * Het systeem moet minimaal 20GB opslagruimte hebben.                                                   |
+| Req_12         | Prio_03  | * Het systeem moet een remote directory structuur kunnen maken.                                         |
+| Req_13         | Prio_03  | * Het systeem moet de bestanden hunnen synchroniseren: deleten, updaten, overschrijven.                 |
+| Req_14         | Prio_04  | * Het systeem moet conflicterende processen stoppen.                                                    |
+| Req_15         | Prio_03  | * Het systeem moet het SUSHI protocol accepteren.                                                       |
+| Req_16         | Prio_01  | * Het systeem moet met een 70th percentile van de maximale upload en download snelheid van de gebruiker functioneren. |
 
 ## Niet-functionele requirements
 

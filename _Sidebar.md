@@ -2,15 +2,15 @@
 - [[Home]]
 - [[Opdracht]]
 - [[Productverantwoording]]
-- [[User-stories]]
-- [[Requirements]]
-    * [[RequirementsTraceability]] 
+<!-- - [[User-stories]] -->
+<!--  - [[Requirements]] -->
+- [[RequirementsTraceability]] 
 - [[ApplicatieProtocol]]
 - [[Infrastructuur]]
-- [[HTTP-protocol]]
-- [[UML]]
+<!-- - [[HTTP-protocol]] -->
+<!-- - [[UML]]
     * [[UsecaseScenarios]]
     * [[Usecasediagram]]
     * [[Classdiagram]]
-    * [[Packagesdiagram]]
+    * [[Packagesdiagram]] -->
 - [[Versiecontrole]]
