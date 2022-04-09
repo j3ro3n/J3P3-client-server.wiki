@@ -7,9 +7,10 @@ Github is het beheersysteem dat wij hebben gekozen om alle bestanden te bundelen
 
 Wij hebben gewerkt in:
 - Project:
-    * repository [[https://github.com/j3ro3n/J3P3-client-server]] | Hier staat de meest actuele code met alle historie.
-    * repository [[https://github.com/j3ro3n/J3P3-client-server/wiki]] Hier staat de documentatie een wiki.
+    * repository [[https://github.com/sdenboer/Sushi]] | Hier staat de meest actuele operationele code.
+    * repository [[https://github.com/j3ro3n/J3P3-client-server]] Hier staat de opstart van het project.
+    * repository [[https://github.com/j3ro3n/J3P3-client-server/wiki]] Hier staat de documentatie in een wiki.
     
 - Bronnen: 
     * [[https://github.com]] standaard webpagina Github.
-    * [[https://guides.github.com/activities/hello-world/]]  voor een goede beginners handleiding voor Github.
+    * [[https://guides.github.com/activities/hello-world/]] voor een goede beginners handleiding voor Github.
