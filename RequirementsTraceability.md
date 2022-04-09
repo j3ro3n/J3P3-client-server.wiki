@@ -29,10 +29,10 @@ ICT-systeem uitvoert ten behoeve van een gebruiker van het systeem.
 | Req_09         | Prio_01  | * Het systeem moet de gebruiker op de console informeren als een opdracht fout is uitgevoerd.           |
 | Req_10         | Prio_02  | * Het systeem moet bestanden groter dan 4GB toestaan om te up- en downloaden.                           |
 | Req_11         | Prio_01  | * Het systeem moet minimaal 20GB opslagruimte hebben.                                                   |
-| Req_12         | Prio_03  | * Het systeem moet een remote directory structuur kunnen maken.                                         |
+| Req_12         | Prio_02  | * Het systeem moet een remote directory structuur kunnen maken.                                         |
 | Req_13         | Prio_03  | * Het systeem moet de bestanden hunnen synchroniseren: deleten, updaten, overschrijven.                 |
-| Req_14         | Prio_04  | * Het systeem moet conflicterende processen stoppen.                                                    |
-| Req_15         | Prio_03  | * Het systeem moet het SUSHI protocol accepteren.                                                       |
+| Req_14         | Prio_03  | * Het systeem moet conflicterende processen stoppen.                                                    |
+| Req_15         | Prio_01  | * Het systeem moet het SUSHI protocol accepteren.                                                       |
 | Req_16         | Prio_01  | * Het systeem moet met een 70th percentile van de maximale upload en download snelheid van de gebruiker functioneren. |
 
 ## Niet-functionele requirements
@@ -49,7 +49,7 @@ categorieën kwaliteitseisen en kan heel goed als checklist worden gebruikt.
 | Req_20         | Prio_01  | * De bestanden in het systeem moeten door meerdere gebruikers te benaderen zijn.                                                                                                                                     |
 | Req_21         | Prio_03  | * Het systeem moet informatie over uploadsnelheid en bestandsafhandelingen delen met de gebruikers.                                                                                                                  |
 | Req_22         | Prio_02  | * Het systeem moet schaalbaar zijn als er meerdere gebruikers actief zijn.                                                                                                                                           |
-| Req_23         | Prio_04  | * Het systeem mag geuploade bestanden niet uitvoeren op de server (local read, write. not execute)                                                                                                                   |                                                                                                                               |
+| Req_23         | Prio_03  | * Het systeem mag geuploade bestanden niet uitvoeren op de server (local read, write. not execute)                                                                                                                   |                                                                                                                               |
 | Req_24         | Prio_01  | * De applicatie en server moeten testbaar zijn door middel van UT's.                                                                                                                                                 | 
 | Req_25         | Prio_01  | * De gebruiker hoeft alleen gebruik te maken van het executable jar bestand of Docker container. Installatie moet niet nodig zijn.                                                                                                       | 
 

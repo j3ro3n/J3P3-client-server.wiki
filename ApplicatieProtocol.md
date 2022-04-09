@@ -21,7 +21,7 @@ Het Sushi (Standard Uniform Staging Highway Interface) applicatieprotocol zorgt 
 > Requirement ID: Req_01, Req_10
 
 > Request: REMOVE  
-> Response: synchroniseer, delete, update, overwrite a file from the given directory from the server 
+> Response: synchroniseer, delete, update, overwrite a file from the given directory from the server  
 > Requirement ID: Req_13
 
 ### Sushi Serving
