@@ -1,6 +1,7 @@
 ## Client-Server applicatie
 - [[Home]]
-- [[Opdracht]]
+- [[Opdracht]]  
+    * [[Beoordelingscriteria]]  
 - [[Productverantwoording]]
 <!-- - [[User-stories]] -->
 <!--  - [[Requirements]] -->
