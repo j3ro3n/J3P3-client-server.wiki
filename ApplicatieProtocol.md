@@ -27,7 +27,7 @@ Het Sushi (Standard Uniform Staging Highway Interface) applicatieprotocol zorgt 
 ### Sushi Serving
 
 > Request: STATUS  
-> Response: Serving statuses 1 through 8    
+> Response: Serving statuses 0 through 8    
 > Requirement ID: Req_08, Req_09  
 
 > Request:    RETRIEVE    
@@ -37,7 +37,7 @@ Het Sushi (Standard Uniform Staging Highway Interface) applicatieprotocol zorgt 
 ## Legenda
 Order -> request: IP: port  
 Serving -> command: status, file, push, pull, remove 
-response headers: status 1 through 8  
+response headers: status 0 through 8  
 request header: method, encryption, path  
 body: data stream  
 only support utf8
